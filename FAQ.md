@@ -3,8 +3,9 @@
 **What Compute Hardware is needed for recording data?**
 
 JABS recording hardware uses the SBC (single board computer - nvidia jetson). These need to be a TX2 or nano model or newer, just to keep up with video compression.
+
 The Raspberry Pi is used as a webserver for controlling multiple setups through one web portal. We've only tested using an RPi3 and RPi4. It's very likely that weaker RPis would be bogged down with the streaming service.
-See https://github.com/KumarLabJax/JABS-data-pipeline/issues/1 for additional comments on replacing the SBC with other hardware.
+See [this issue](https://github.com/KumarLabJax/JABS-data-pipeline/issues/1) for additional comments on replacing the SBC with other hardware.
 
 **What Computer Hardware is needed for processing videos to get pose files?**
 
